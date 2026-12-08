@@ -27,7 +27,7 @@ calculator.html
     <script src="calculator.js" defer></script>
 </head>
 <body>
-    <h2>YAZHINIKA - 26004619</h2>
+    <h2>PRIYADHARSHINI S - 26001904</h2>
     <div class="calculator">
         <input type="text" id="display" disabled>
         <div class="buttons">
